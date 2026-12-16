@@ -6,8 +6,8 @@
 
 | Файл | Назначение и статус | Исходник и сборка | Контакты и QR |
 |---|---|---|---|
-| [universal-v2/kado-exhibition-a4-public.html](universal-v2/kado-exhibition-a4-public.html) | **Актуальный редактируемый шаблон** (обезличенная универсальная редакция `3 + 3`: лицевая — *«Где компания упускает выручку»* [`тарифы`, `звонки`, `КП`], оборот — *«Где компания переплачивает»* [`завтрак`, `ТЗ`, `климат`] + карточка *«А у нас… / ?»*) | Редактируется напрямую в HTML/CSS/SVG; собирается в PDF через headless Chrome (см. ниже) | Только публичный Telegram `@kado_agi` + встроенный векторный QR → `https://t.me/kado_agi?direct` |
-| [universal-v2/kado-exhibition-a4-public.pdf](universal-v2/kado-exhibition-a4-public.pdf) | **Актуальный публичный PDF** (2 стр. A4, `594.96×841.92 pt`, без привязки к датам SIFT). Соответствие реестру: `08, 02, 04` + `19, 16, 34` (сверка цифр в [research/printed-cards-evidence.md](../research/printed-cards-evidence.md)) | Собран из `universal-v2/kado-exhibition-a4-public.html` | Проверено (2 стр. A4, QR на стр. 2 → `https://t.me/kado_agi?direct`) |
+| [universal-v2/kado-exhibition-a4-public.html](universal-v2/kado-exhibition-a4-public.html) | **Актуальный редактируемый шаблон** (обезличенная универсальная редакция `3 + 3` в формате 6 вопросов: лицевая — *«Где компания упускает выручку»* [`тарифы`, `звонки`, `КП`], оборот — *«Где компания переплачивает»* [`шведская линия`, `ТЗ`, `поставщики`] + карточка *«А у нас… / ?»*) | Редактируется напрямую в HTML/CSS/SVG; собирается в PDF через headless Chrome (см. ниже) | Только публичный Telegram `@kado_agi` + встроенный векторный QR → `https://t.me/kado_agi?direct` |
+| [universal-v2/kado-exhibition-a4-public.pdf](universal-v2/kado-exhibition-a4-public.pdf) | **Актуальный публичный PDF** (2 стр. A4, `594.96×841.92 pt`, без привязки к датам SIFT). Соответствие реестру: `08, 02, 04` + `19, 16, 17` (сверка цифр в [research/printed-cards-evidence.md](../research/printed-cards-evidence.md)) | Собран из `universal-v2/kado-exhibition-a4-public.html` | Проверено (2 стр. A4, QR на стр. 2 → `https://t.me/kado_agi?direct`) |
 
 ## Исторические выпуски SIFT 2026 (сохранены без изменений)
 
