@@ -403,21 +403,21 @@
     }
 
     #side-2 .cases-stack {
-      gap: 3.6mm;
+      gap: 3.2mm;
       flex-grow: 0;
     }
 
     #side-2 .case-card {
-      padding: 3.8mm 4.5mm 3.8mm 5.2mm;
+      padding: 3.5mm 4.5mm 3.5mm 5.2mm;
     }
 
     /* ===== 7TH CARD: "А У НАС..." + "?" ===== */
     .your-card {
-      margin-top: 3.8mm;
+      margin-top: 3.2mm;
       border: 1.5px dashed var(--accent);
       border-radius: 2.8mm;
       background: var(--tint-warm);
-      padding: 4mm 4.5mm 4mm 5.2mm;
+      padding: 3.5mm 4.5mm 3.5mm 5.2mm;
       display: grid;
       grid-template-columns: 18.5mm 1fr 49mm;
       gap: 3.4mm;
@@ -459,9 +459,9 @@
     .write-lines {
       display: flex;
       flex-direction: column;
-      gap: 8mm;
-      margin-top: 6mm;
-      margin-bottom: 1.2mm;
+      gap: 7.4mm;
+      margin-top: 5.2mm;
+      margin-bottom: 1mm;
     }
 
     .write-line {
@@ -493,23 +493,23 @@
       line-height: 1.22;
     }
 
-    /* ===== BOTTOM CONTACT + QR BANNER ===== */
+    /* ===== BOTTOM CONTACT + SLOGAN + QR BANNER ===== */
     .contact-banner {
-      margin-top: 3.8mm;
+      margin-top: 3.4mm;
       background: var(--pine);
       color: #ffffff;
       border-radius: 2.8mm;
-      padding: 4.5mm 5mm;
+      padding: 4.2mm 4.8mm;
       display: grid;
       grid-template-columns: 1fr 25mm;
-      gap: 5mm;
+      gap: 4.8mm;
       align-items: center;
     }
 
     .contact-left {
       display: flex;
       flex-direction: column;
-      gap: 2.6mm;
+      gap: 2.2mm;
     }
 
     .contact-brand-row {
@@ -517,45 +517,57 @@
       align-items: center;
       justify-content: space-between;
       border-bottom: 1px solid rgba(255, 255, 255, 0.16);
-      padding-bottom: 2.4mm;
+      padding-bottom: 2.1mm;
     }
 
     .contact-brand {
       display: flex;
       align-items: center;
-      gap: 2.8mm;
+      gap: 2.6mm;
     }
 
     .contact-word {
-      font-size: 13pt;
+      font-size: 12.2pt;
       font-weight: 800;
-      letter-spacing: 2.2px;
+      letter-spacing: 2px;
       color: #ffffff;
       line-height: 1;
     }
 
     .contact-names {
-      font-size: 8.8pt;
+      font-size: 8.6pt;
       color: #d6e2e5;
-      margin-left: 1.2mm;
+      margin-left: 1mm;
     }
 
     .contact-public-line {
-      font-size: 8.6pt;
+      font-size: 8.4pt;
       font-weight: 700;
       color: #f6c9b8;
       white-space: nowrap;
     }
 
+    .contact-slogan {
+      font-size: 11.4pt;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.15px;
+      color: #ffffff;
+    }
+
+    .contact-slogan-accent {
+      color: #f6c9b8;
+    }
+
     .contact-cta-main {
-      font-size: 10pt;
-      line-height: 1.42;
-      color: #eef4f5;
+      font-size: 8.9pt;
+      line-height: 1.36;
+      color: #d6e2e5;
     }
 
     .contact-cta-main strong {
       color: #ffffff;
-      font-weight: 800;
+      font-weight: 700;
     }
 
     .qr-wrap {
@@ -768,7 +780,7 @@
           <div class="case-audience">Отель · Санаторий · Ресторан · Шеф-повар · F&amp;B</div>
           <div class="case-title">Сколько стоит яичница, которую гости не&nbsp;съели?</div>
           <div class="case-text">
-            В Lisbon Marriott камера и весы показали, что после завтраков списывают около 50 кг яичницы в неделю — <b>почти на €10 000 в год на одном блюде</b>. Шеф стал готовить меньшими партиями.
+            В Lisbon Marriott <b>ИИ по данным камеры и весов выявил</b>, что за неделю после завтраков выбрасывают около 50 кг яичницы — <b>почти на €10 000 в год на одном блюде</b>. Шеф стал готовить меньшими партиями.
           </div>
         </div>
         <div class="case-proof">
@@ -797,7 +809,7 @@
         </div>
         <div class="case-proof">
           <div class="proof-metric">Более 2 млн ₽</div>
-          <div class="proof-detail">за 4 мес. — оценка стоимости времени при подготовке 400+&nbsp;ТЗ</div>
+          <div class="proof-detail">За 4 месяца при подготовке 400+&nbsp;ТЗ. Так в компании оценили стоимость сэкономленного времени</div>
           <div class="proof-source-block">
             <div class="proof-company">«Акрон Холдинг»</div>
             <div class="proof-profile">промышленная группа (РФ)</div>
@@ -870,8 +882,13 @@
           <div class="contact-public-line">Telegram: @kado_agi</div>
         </div>
 
+        <div class="contact-slogan">
+          Зачем учить всю команду работать с ИИ,<br>
+          <span class="contact-slogan-accent">если можно научить ИИ работать с вашей командой?</span>
+        </div>
+
         <div class="contact-cta-main">
-          <strong>Узнали свою ситуацию?</strong> Напишите нам. Расскажите, как это происходит у вас. Обсудим, чем может помочь ИИ и сколько это будет стоить.
+          <strong>Узнали свою ситуацию?</strong> Напишите нам. Обсудим, как это могло бы работать у вас и сколько это будет стоить.
         </div>
       </div>
 
