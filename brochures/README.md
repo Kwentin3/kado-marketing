@@ -15,29 +15,45 @@
 
 > **Почему `kado-sift2026-a4-v3.pdf` из комплекта переименован в `kado-sift2026-a4-v3-19-situations.pdf`:** в локальной рабочей папке SIFT под именем `kado-sift2026-a4-v3.pdf` также существовала промежуточная 6-карточная редакция с личными контактами. Явный суффикс `-19-situations` исключает путаницу между двумя разными макетами.
 
-## Как пересобрать печатный PDF из HTML-шаблона
+## Как собрать новую листовку из HTML-шаблона
 
-1. Скопируйте [sift-2026/kado-sift2026-a4-public.html](sift-2026/kado-sift2026-a4-public.html) (для локальной печати с личным телефоном или почтой работайте с копией вне Git, чтобы не коммитить личные данные).
-2. Обновите карточки (номера, заголовки, механику и проверенные цифры — по [research/situations-register.md](../research/situations-register.md) и [research/printed-cards-evidence.md](../research/printed-cards-evidence.md)).
-3. Соберите 2-страничный PDF A4 без служебных колонтитулов браузера:
+1. **Создайте рабочую копию шаблона в новой папке** (не перезаписывайте исторический `sift-2026`):
+   - для публичной версии в Git: `brochures/<event-slug>/kado-<event-slug>-a4-public.html`;
+   - для локальной печати с личным телефоном или почтой: работайте с копией **вне Git**, чтобы не коммитить личные контакты.
+2. **Обновите содержимое копии на обеих сторонах листа:**
+   - название мероприятия и дату в шапке Стороны 1, в подзаголовке Стороны 2, в заголовке блока заметок и в теге `<title>` (он попадает в метаданные PDF);
+   - состав, число и нумерацию карточек (включая подсказку `Номера 01–06` и подпись в колонтитуле Стороны 1 `На обороте: ещё 3 ситуации...`);
+   - формулировки и проверенные цифры — по [research/situations-register.md](../research/situations-register.md) и [research/printed-cards-evidence.md](../research/printed-cards-evidence.md).
+3. **Соберите 2-страничный PDF A4 из изменённой копии** (задайте путь к вашему файлу в переменной `INPUT_HTML` / `$InputHtml`):
 
 ```bash
 # Linux / macOS (Google Chrome или Chromium)
+EVENT_SLUG="next-event"
+INPUT_HTML="brochures/${EVENT_SLUG}/kado-${EVENT_SLUG}-a4-public.html"
+OUTPUT_PDF="brochures/${EVENT_SLUG}/kado-${EVENT_SLUG}-a4-public.pdf"
+
 google-chrome --headless=new --disable-gpu --no-pdf-header-footer \
-  --print-to-pdf=kado-next-event-a4.pdf \
-  "file://$(pwd)/brochures/sift-2026/kado-sift2026-a4-public.html"
+  --print-to-pdf="$(pwd)/${OUTPUT_PDF}" \
+  "file://$(pwd)/${INPUT_HTML}"
 ```
 
 ```powershell
 # Windows (PowerShell)
+$EventSlug = "next-event"
+$InputHtml = (Resolve-Path "brochures\$EventSlug\kado-$EventSlug-a4-public.html").Path
+$OutputPdf = Join-Path (Split-Path $InputHtml) "kado-$EventSlug-a4-public.pdf"
+
 & "C:\Program Files\Google\Chrome\Application\chrome.exe" `
   --headless=new --disable-gpu --no-pdf-header-footer `
-  "--print-to-pdf=kado-next-event-a4.pdf" `
-  "file:///$( (Resolve-Path brochures\sift-2026\kado-sift2026-a4-public.html).Path.Replace('\','/') )"
+  "--print-to-pdf=$OutputPdf" `
+  "file:///$($InputHtml.Replace('\','/'))"
 ```
 
 4. **Параметры печати в типографии:** двусторонняя печать A4, масштаб `100%` (без «по размеру страницы»), матовая бумага `170–250 г/м²` (не бликует и по ней удобно писать ручкой).
-5. **Обязательная проверка перед печатью:** визуально проверить обе страницы (ровно 2 стр., нет обрезки нижнего блока, чекбоксы выровнены с текстом) и отсканировать QR-код камерой телефона.
+5. **Обязательная проверка перед печатью:**
+   - убедиться, что в собранном PDF действительно новый заголовок и новая дата (а не старый `SIFT 2026`);
+   - проверить визуально обе страницы (ровно 2 стр. A4, нет обрезки нижнего блока, чекбоксы выровнены с текстом);
+   - отсканировать QR-код на обороте камерой телефона (должен открывать `https://t.me/kado_agi?direct`).
 
 ## Оригиналы вне Git и недостающие исходники
 

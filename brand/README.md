@@ -8,7 +8,7 @@
 |---|---|---|
 | [kado-mark.svg](kado-mark.svg) | Основной знак (плитка `#132E35`, буква K с терракотовым штрихом `#D46238`) | Светлый |
 | [kado-mark-light.svg](kado-mark-light.svg) | Инверсный знак (белая плитка `#FFFFFF`, контур `#132E35`, штрих `#D46238`) | Тёмный |
-| [kado-logo.svg](kado-logo.svg) | Горизонтальный логотип со словом `KADO` и дескриптором | Светлый |
+| [kado-logo.svg](kado-logo.svg) | Горизонтальный логотип со словом `KADO` и дескриптором (`330×68`, надписи переведены в кривые `<path>`, не зависит от установленных шрифтов) | Светлый |
 | [kado-telegram-avatar.png](kado-telegram-avatar.png) | Аватар `1024×1024` под круглую обрезку Telegram (только знак) | Сплошной `#132E35` |
 | [kado-telegram-avatar-word.png](kado-telegram-avatar-word.png) | Аватар `1024×1024` (знак + слово `KADO`) | Сплошной `#132E35` |
 | [kado_telegram_qr.svg](kado_telegram_qr.svg) | Векторный QR-код на [личные сообщения KADO](https://t.me/kado_agi?direct) | Светлый |
