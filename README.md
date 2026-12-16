@@ -10,7 +10,8 @@
 
 | Что нужно найти | Куда перейти |
 |---|---|
-| **Печатная листовка SIFT 2026 и редактируемый шаблон A4** | [brochures/README.md](brochures/README.md) · [HTML-шаблон](brochures/sift-2026/kado-sift2026-a4-public.html) · [обезличенный PDF](brochures/sift-2026/kado-sift2026-a4-print-final-public.pdf) |
+| **Актуальная выставочная листовка (универсальная v2, `3 + 3` + «А у нас…»)** | [brochures/README.md](brochures/README.md) · [HTML-шаблон v2](brochures/universal-v2/kado-exhibition-a4-public.html) · [публичный PDF v2](brochures/universal-v2/kado-exhibition-a4-public.pdf) |
+| **Исторический выпуск SIFT 2026 (архив)** | [HTML SIFT 2026](brochures/sift-2026/kado-sift2026-a4-public.html) · [обезличенный PDF SIFT 2026](brochures/sift-2026/kado-sift2026-a4-print-final-public.pdf) |
 | **Подобрать ситуации по аудитории (отели, санатории, поставщики, УК)** | [research/audience-map.md](research/audience-map.md) |
 | **Полный реестр 35 рабочих ситуаций (7 разделов)** | [research/situations-register.md](research/situations-register.md) |
 | **Проверить каждую цифру из 6 печатных карточек** | [research/printed-cards-evidence.md](research/printed-cards-evidence.md) |
@@ -36,6 +37,6 @@ kado-marketing/
 
 1. **Определите аудиторию и выберите 5–6 ситуаций.** Откройте [research/audience-map.md](research/audience-map.md) и [research/situations-register.md](research/situations-register.md). В печать с измеренным результатом берите позиции со статусом **`Внедрение`**; гипотезы KADO (`Гипотеза`) и неподтверждённые практики (`Практика`) не выдавайте за внедрённые кейсы.
 2. **Проверьте каждую цифру по первоисточнику.** Зафиксируйте компанию, измеренную операцию, масштаб/период и оговорки (см. формат в [research/printed-cards-evidence.md](research/printed-cards-evidence.md)). Если добавляете новый кейс, внесите его в реестр и таблицу проверки.
-3. **Соберите новый макет на базе шаблона.** Скопируйте [brochures/sift-2026/kado-sift2026-a4-public.html](brochures/sift-2026/kado-sift2026-a4-public.html) в `brochures/<event-slug>/kado-<event-slug>-a4-public.html`, обновите название события, дату, `<title>`, состав, число и нумерацию карточек на обеих сторонах и соберите двусторонний PDF A4 из этой копии по инструкции в [brochures/README.md](brochures/README.md).
+3. **Соберите новый макет на базе актуального шаблона.** Скопируйте [brochures/universal-v2/kado-exhibition-a4-public.html](brochures/universal-v2/kado-exhibition-a4-public.html) в `brochures/<event-slug>/kado-<event-slug>-a4-public.html`, обновите при необходимости название события, `<title>`, состав карточек и ключевые слова у QR, затем соберите двусторонний PDF A4 из этой копии по инструкции в [brochures/README.md](brochures/README.md).
 4. **Проверьте публичность перед коммитом.** Репозиторий **публичный**: не коммитьте личные телефоны, личные почтовые ящики, переписку, клиентские конфиденциальные данные и исходные архивы. В Git кладите только обезличенные версии с публичным Telegram `@kado_agi` ([https://t.me/kado_agi?direct](https://t.me/kado_agi?direct)); личные контакты подставляйте только в локальную копию перед типографией.
 5. **Проверьте макет и QR перед печатью.** Убедитесь, что PDF занимает ровно 2 страницы A4 без обрезки полей, а QR-код сканируется и ведёт в [сообщения KADO](https://t.me/kado_agi?direct).
