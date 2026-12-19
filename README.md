@@ -10,6 +10,8 @@
 
 | Что нужно найти | Куда перейти |
 |---|---|
+| **Первое знакомство с KADO. Чем мы занимаемся и зачем идём на выставку** | [Рассказ в PDF](training/KADO-po-druzheski.pdf) · [Текст для чтения и обсуждения](training/KADO-po-druzheski.md) |
+| **Как вдвоём подготовиться к первой выставке** | [План для напарника в PDF](training/KADO-karta-kursa.pdf) · [Упражнения и источники](training/KADO-karta-kursa.md) |
 | **Актуальная выставочная листовка (универсальная v2, `3 + 3` + «А у нас…»)** | [brochures/README.md](brochures/README.md) · [HTML-шаблон v2](brochures/universal-v2/kado-exhibition-a4-public.html) · [публичный PDF v2](brochures/universal-v2/kado-exhibition-a4-public.pdf) |
 | **Исторический выпуск SIFT 2026 (архив)** | [HTML SIFT 2026](brochures/sift-2026/kado-sift2026-a4-public.html) · [обезличенный PDF SIFT 2026](brochures/sift-2026/kado-sift2026-a4-print-final-public.pdf) |
 | **Подобрать ситуации по аудитории (отели, санатории, поставщики, УК)** | [research/audience-map.md](research/audience-map.md) |
@@ -28,6 +30,7 @@ kado-marketing/
 ├── brand/        # Знак KADO (светлый/тёмный фон), логотип, PNG-аватары, QR (SVG/PNG), палитра и шрифты
 ├── research/     # Бриф, задание на исследование, реестр 35 ситуаций, карта аудиторий, сверка цифр
 ├── brochures/    # Выпуски SIFT 2026, HTML-шаблон, инструкция сборки PDF, заметки для следующей редакции
+├── training/     # Рассказ для нового коллеги и план совместной подготовки к выставке
 └── examples/     # Указатель профильных репозиториев (РЦК Кубани, СОУД, Люкс-Юг, Buffet Pulse, НГА)
 ```
 
