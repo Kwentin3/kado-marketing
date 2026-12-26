@@ -6,7 +6,7 @@
 
 | Файл | Назначение и статус | Исходник и сборка | Контакты и QR |
 |---|---|---|---|
-| [executive-a4/kado-executive-a4-public.html](executive-a4/kado-executive-a4-public.html) | **Редактируемый шаблон (1 стр. A4)** для пересылки руководителю в мессенджере или почте: возможность для бизнеса, знакомство с KADO и принцип, иллюстрация на заявке (40 халатов для спа), мировой опыт по трём направлениям (`Jannah Hotels & Resorts`, `Meera Tower`, `Walmart`) и открытое приглашение на первый разговор | Редактируется напрямую в HTML/CSS/SVG; собирается в PDF через headless Chrome | Только публичный Telegram `@kado_agi`, кликабельная кнопка и векторный QR → `https://t.me/kado_agi?direct` |
+| [executive-a4/kado-executive-a4-public.html](executive-a4/kado-executive-a4-public.html) | **Редактируемый шаблон (1 стр. A4)** для пересылки руководителю в мессенджере или почте: возможность для бизнеса, знакомство с KADO и принцип, иллюстрация на заявке (40 халатов для спа), мировой опыт по трём направлениям (`Jannah Hotels & Resorts`, `«Акрон Холдинг»`, `Walmart`) и открытое приглашение на первый разговор | Редактируется напрямую в HTML/CSS/SVG; собирается в PDF через headless Chrome | Только публичный Telegram `@kado_agi`, кликабельная кнопка и векторный QR → `https://t.me/kado_agi?direct` |
 | [executive-a4/kado-executive-a4-public.pdf](executive-a4/kado-executive-a4-public.pdf) | **Одностраничный PDF A4** (`594.96×841.92 pt`, обновлённая редакция по итогам ревью #6) | Собран из `executive-a4/kado-executive-a4-public.html` | Проверено (1 стр. A4, кликабельная кнопка и QR → `https://t.me/kado_agi?direct`) |
 
 ## Актуальная выставочная редакция — `universal-v2` (по итогам ревью #2)
